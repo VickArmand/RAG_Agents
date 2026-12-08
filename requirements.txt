@@ -1,0 +1,8 @@
+langchain
+langchain-nvidia-ai-endpoints
+langchain-community
+langchain-chroma
+langchain-text-splitters
+pypdf
+beautifulsoup4
+youtube-transcript-api
